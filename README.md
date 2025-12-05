@@ -1,5 +1,5 @@
-# storybook-build
+# storybook-build (ARCHIVED)
 
-The `docs` folder here is published to https://storybook.posthog.net/
+This repo is no longer in use. Storybook now deploys via Cloudflare Pages.
 
-.
+See: https://storybook.dev.posthog.dev/
